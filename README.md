@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sujana Nimmagadda 👋
 
-<!--
-**sujana-nimmagadda/sujana-nimmagadda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech in Electronics & Communication Engineering
+- 💻 Interested in Embedded Systems and Signal Processing
+- 🛰️ Passionate about Space Technology and CubeSat Development
+- 📚 Currently preparing for GATE EC
+- 🌱 Learning C, Java, Verilog, and QNX RTOS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- C
+- Python
+- Arduino
+- ESP32
+- MATLAB
+- Git & GitHub
+
+## Projects
+
+- 🛰️ CubeSat Workshop
+- ☀️ IoT-Based Automatic Solar Panel Cleaning System
+- 📡 Signal Processing Basics
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
