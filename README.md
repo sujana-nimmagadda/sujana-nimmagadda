@@ -22,6 +22,8 @@
 - 🛰️ CubeSat Workshop
 - ☀️ IoT-Based Automatic Solar Panel Cleaning System
 - 📡 Signal Processing Basics
+- Live-Face-Authentication
+
 
 ## Connect
 
